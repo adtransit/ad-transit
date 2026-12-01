@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AD Transit | Making Every Journey Easier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">AD Transit</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#booking">Book Tickets</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>Making Every Journey Easier</h1>
+        <p>
+            Your journey, your choice.
+            Book car, bus and train tickets in one place.
+        </p>
+        <a href="#booking" class="main-btn">Book Your Journey</a>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <h2>Book Your Tickets</h2>
+        <p>Choose your preferred mode of transport.</p>
+
+        <div class="transport-options">
+            <button class="mode-btn" data-mode="Train">Train</button>
+            <button class="mode-btn" data-mode="Bus">Bus</button>
+            <button class="mode-btn" data-mode="Car">Car</button>
+        </div>
+
+        <form id="booking-form">
+            <label for="from">From</label>
+            <input type="text" id="from" placeholder="Enter starting location" required>
+
+            <label for="to">To</label>
+            <input type="text" id="to" placeholder="Enter destination" required>
+
+            <label for="date">Journey Date</label>
+            <input type="date" id="date" required>
+
+            <button type="submit" class="main-btn">Search Tickets</button>
+        </form>
+
+        <p id="result"></p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About AD Transit</h2>
+        <p>
+            AD Transit is a unified travel booking portal designed
+            to make journeys easier by bringing car, bus and train
+            booking options together on one platform.
+        </p>
+    </section>
+  <!-- Contact Section -->
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Have questions about AD Transit?</p>
+    <p>We are here to help make your journey easier.</p>
+
+    <p>Email: adtransit@gmail.com</p>
+
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>AD Transit</h3>
+        <p>Making Every Journey Easier</p>
+        <p>© 2026 AD Transit. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
